@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Everyday Sneaker | Dune</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VY0D072VFQ"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date()); gtag('config', 'G-VY0D072VFQ');
+    </script>
+</head>
+<body class="bg-[#fafafa] text-gray-800 font-sans">
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 flex justify-between items-center h-16">
+            <a href="index.html" class="text-2xl font-bold text-green-800">Dune</a>
+            <a href="sneakers.html" class="text-gray-600 hover:text-green-700">Back to Shop</a>
+            <a href="cart.html" class="bg-green-700 text-white px-5 py-2 rounded-full">Cart (0)</a>
+        </div>
+    </nav>
+
+    <div class="max-w-7xl mx-auto px-4 py-16 flex flex-col md:flex-row gap-12">
+        <div class="md:w-1/2">
+            <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Everyday Sneaker" class="w-full rounded-2xl shadow-lg">
+        </div>
+        <div class="md:w-1/2 flex flex-col justify-center">
+            <h1 class="text-4xl font-extrabold mb-2">The Everyday Sneaker</h1>
+            <p class="text-2xl text-gray-900 mb-6">₹2,999</p>
+            <p class="text-gray-600 mb-8">Crafted from recycled ocean plastics, this sneaker is designed for all-day comfort and breathability.</p>
+            
+            <div class="mb-6">
+                <label class="font-bold block mb-2">Select Size:</label>
+                <select id="shoeSize" class="w-full p-3 border border-gray-300 rounded-lg">
+                    <option>UK 7</option>
+                    <option>UK 8</option>
+                    <option>UK 9</option>
+                </select>
+            </div>
+
+            <button onclick="addToCart()" class="w-full bg-gray-900 text-white py-4 rounded-xl text-lg font-bold hover:bg-gray-800 transition shadow-lg">
+                Add to Cart
+            </button>
+        </div>
+    </div>
+
+    <script>
+        function addToCart() {
+            const size = document.getElementById('shoeSize').value;
+            if (typeof gtag === 'function') {
+                gtag('event', 'add_to_cart', {
+                    currency: 'INR',
+                    value: 2999,
+                    items: [{ item_name: 'The Everyday Sneaker', price: 2999, item_variant: size }]
+                });
+            }
+            window.location.href = "cart.html";
+        }
+    </script>
+</body>
+</html>

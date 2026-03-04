@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dune Footwear | Sustainable & Comfortable</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .shoe-card img { transition: opacity 0.3s ease-in-out; }
+        .shoe-hover { position: absolute; top: 0; left: 0; opacity: 0; }
+        .shoe-card:hover .shoe-hover { opacity: 1; }
+        .shoe-card:hover .shoe-main { opacity: 0; }
+    </style>
+
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VY0D072VFQ"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-VY0D072VFQ');
+    </script>
+
+    <script type="text/javascript">
+        (function(c,l,a,r,i,t,y){
+            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+            t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+"YOUR_CLARITY_PROJECT_ID";
+            y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+        })(window, document, "clarity", "script");
+    </script>
+</head>
+<body class="bg-[#fafafa] text-gray-800 font-sans antialiased">
+
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-16">
+            <div class="flex items-center">
+                <a href="index.html" class="text-2xl font-bold tracking-tight text-green-800">Dune</a>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="sneakers.html" class="text-gray-600 hover:text-green-700 font-medium transition">Sneakers</a>
+                <a href="sneakers.html" class="text-gray-600 hover:text-green-700 font-medium transition">Slip-ons</a>
+                <a href="our-story.html" class="text-gray-600 hover:text-green-700 font-medium transition">Our Story</a>
+            </div>
+            <div>
+                <a href="cart.html" class="bg-green-700 text-white px-5 py-2 rounded-full font-medium hover:bg-green-800 transition block">Cart (0)</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative bg-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 pr-8">
+                <h1 class="text-5xl font-extrabold tracking-tight text-gray-900 mb-6">Comfort that doesn't cost the Earth.</h1>
+                <p class="text-lg text-gray-600 mb-8">Made with recycled materials, merino wool, and natural cotton. Step into the future of sustainable footwear.</p>
+                <button onclick="trackShopClick()" class="bg-gray-900 text-white px-8 py-3 text-lg font-medium rounded-full hover:bg-gray-800 transition shadow-lg">
+                    Shop Collection
+                </button>
+            </div>
+            <div class="md:w-1/2 mt-10 md:mt-0">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Sustainable Sneakers" class="rounded-xl shadow-2xl object-cover h-[400px] w-full">
+            </div>
+        </div>
+    </header>
+
+    <section class="bg-green-50 py-16 border-y border-green-100">
+        <div class="max-w-4xl mx-auto text-center px-4">
+            <h2 class="text-3xl font-bold text-gray-900 mb-4">Not sure which style is for you?</h2>
+            <p class="text-gray-600 mb-8">Take our 30-second interactive quiz to find the perfect shoe for your daily routine.</p>
+            <button onclick="startFitQuiz()" class="bg-green-700 text-white px-8 py-3 text-lg font-medium rounded-full hover:bg-green-800 transition shadow-md">
+                Start the Quiz
+            </button>
+        </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+        <div class="flex justify-between items-end mb-10">
+            <h2 class="text-3xl font-bold text-gray-900">Bestsellers</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+            <a href="product.html" class="group cursor-pointer block">
+                <div class="relative bg-gray-100 rounded-xl overflow-hidden h-80 shoe-card mb-4 flex justify-center items-center">
+                    <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Everyday Sneaker" class="shoe-main w-full h-full object-cover">
+                    <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Everyday Sneaker Lifestyle" class="shoe-hover w-full h-full object-cover">
+                </div>
+                <h3 class="text-lg font-bold text-gray-900">The Everyday Sneaker</h3>
+                <p class="text-gray-500 mb-2">Recycled PET Bottles</p>
+                <p class="font-medium text-gray-900">₹2,999</p>
+            </a>
+
+            <a href="product.html" class="group cursor-pointer block">
+                <div class="relative bg-gray-100 rounded-xl overflow-hidden h-80 shoe-card mb-4 flex justify-center items-center">
+                    <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Merino Slip-On" class="shoe-main w-full h-full object-cover">
+                    <img src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Merino Slip-On Lifestyle" class="shoe-hover w-full h-full object-cover">
+                </div>
+                <h3 class="text-lg font-bold text-gray-900">Merino Wool Slip-On</h3>
+                <p class="text-gray-500 mb-2">Australian Merino Wool</p>
+                <p class="font-medium text-gray-900">₹3,499</p>
+            </a>
+
+            <a href="product.html" class="group cursor-pointer block">
+                <div class="relative bg-gray-100 rounded-xl overflow-hidden h-80 shoe-card mb-4 flex justify-center items-center">
+                    <img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Classic Walker" class="shoe-main w-full h-full object-cover">
+                    <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Classic Walker Lifestyle" class="shoe-hover w-full h-full object-cover">
+                </div>
+                <h3 class="text-lg font-bold text-gray-900">The Classic Walker</h3>
+                <p class="text-gray-500 mb-2">Organic Cotton</p>
+                <p class="font-medium text-gray-900">₹2,499</p>
+            </a>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="text-gray-400">&copy; 2026 Dune Footwear. Built for tracking & interactivity.</p>
+        </div>
+    </footer>
+
+    <script>
+        function trackShopClick() {
+            if (typeof gtag === 'function') {
+                gtag('event', 'click_shop_hero', {
+                    'event_category': 'navigation',
+                    'event_label': 'Hero Section Button'
+                });
+            }
+            // Redirect to the sneakers page after tracking
+            window.location.href = "sneakers.html";
+        }
+
+        function startFitQuiz() {
+            if (typeof gtag === 'function') {
+                gtag('event', 'start_fit_quiz', {
+                    'event_category': 'engagement',
+                    'button_location': 'mid_page_banner'
+                });
+            }
+            if (typeof clarity === 'function') { clarity("set", "quiz_started", "true"); }
+            alert("The 'Find Your Fit' Interactive Modal would pop up here! Both GA4 and Clarity have recorded this interaction.");
+        }
+    </script>
+</body>
+</html>
